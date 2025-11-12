@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/mobility-test/static/css/main.18e11287.css",
+    "main.js": "/mobility-test/static/js/main.5ca8c662.js",
+    "static/js/879.56a3611b.chunk.js": "/mobility-test/static/js/879.56a3611b.chunk.js",
+    "static/js/453.42145387.chunk.js": "/mobility-test/static/js/453.42145387.chunk.js",
+    "service-worker.js": "/mobility-test/service-worker.js",
+    "index.html": "/mobility-test/index.html",
+    "main.18e11287.css.map": "/mobility-test/static/css/main.18e11287.css.map",
+    "main.5ca8c662.js.map": "/mobility-test/static/js/main.5ca8c662.js.map",
+    "879.56a3611b.chunk.js.map": "/mobility-test/static/js/879.56a3611b.chunk.js.map",
+    "453.42145387.chunk.js.map": "/mobility-test/static/js/453.42145387.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18e11287.css",
+    "static/js/main.5ca8c662.js"
+  ]
+}
